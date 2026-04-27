@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "make-4.4.1.tar.gz",
+      "gost12": "54cbae76532b93cf6bf9da23300f7cfa5f91866b3bbea40cc287e122a79bd8ff",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "make-4.4.1.tar.gz",
+      "remote_url": "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz",
+      "sha256": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3",
+      "size": 2348200,
+      "token": "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz",
+      "wanted": "make-4.4.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "make",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.4.1-1",
+    "name": "make",
+    "release": "1",
+    "version": "4.4.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "make.spec",
+    "gost12": "f0a53304847f59f5a940dd0b532a46b341937dd664dd034ee23f935d29de8c68",
+    "preprocessed_sha256": "5c27597e75865a314088a93e7665f926263cab138effbc5e3ce123cae3dc3495",
+    "sha256": "1f50375c0bb4ce0f77a880dac11d736b298bd5a78a3c196bd6b590e6b8b25959"
+  }
+}

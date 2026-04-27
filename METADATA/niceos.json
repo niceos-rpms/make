@@ -1,0 +1,91 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:make:make:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/make@4.4.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "784730e669bc7c7bb00255486e3c333166858124c1bd766851b0868a8f1daafa",
+  "metadata_format": 2,
+  "package_dir": "make",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/make.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "make-4.4.1.tar.gz",
+        "gost12": "54cbae76532b93cf6bf9da23300f7cfa5f91866b3bbea40cc287e122a79bd8ff",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "make-4.4.1.tar.gz",
+        "remote_url": "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz",
+        "sha256": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3",
+        "size": 2348200,
+        "token": "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz",
+        "wanted": "make-4.4.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.4.1-1",
+    "gost12": "f0a53304847f59f5a940dd0b532a46b341937dd664dd034ee23f935d29de8c68",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "make",
+    "preprocessed_sha256": "5c27597e75865a314088a93e7665f926263cab138effbc5e3ce123cae3dc3495",
+    "release": "1",
+    "sha256": "1f50375c0bb4ce0f77a880dac11d736b298bd5a78a3c196bd6b590e6b8b25959",
+    "summary": "GNU Make build utility",
+    "url": "https://www.gnu.org/software/make/",
+    "version": "4.4.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

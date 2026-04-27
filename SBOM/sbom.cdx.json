@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/make/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "make",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "make"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.4.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1f50375c0bb4ce0f77a880dac11d736b298bd5a78a3c196bd6b590e6b8b25959"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "784730e669bc7c7bb00255486e3c333166858124c1bd766851b0868a8f1daafa"
+        }
+      ],
+      "purl": "pkg:rpm/make@4.4.1-1",
+      "type": "library",
+      "version": "4.4.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dd16fb1d67bfab79a72f5e8390735c49e3e8e70b4945a15ab1f81ddb78658fb3"
+        }
+      ],
+      "name": "make-4.4.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/make/make-4.4.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "make-4.4.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/make/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "make",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "make"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.4.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1f50375c0bb4ce0f77a880dac11d736b298bd5a78a3c196bd6b590e6b8b25959"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "784730e669bc7c7bb00255486e3c333166858124c1bd766851b0868a8f1daafa"
+        }
+      ],
+      "purl": "pkg:rpm/make@4.4.1-1",
+      "type": "library",
+      "version": "4.4.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
